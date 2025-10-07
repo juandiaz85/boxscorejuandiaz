@@ -1,0 +1,29 @@
+
+name: softscore_pro_visual
+description: SoftScore Pro Visual - blue/white theme prototype
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.0.15
+  path_provider: ^2.0.15
+  uuid: ^3.0.7
+  intl: ^0.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+# Firebase dependencies
+firebase_core: ^2.18.0
+cloud_firestore: ^4.8.0
+firebase_auth: ^4.6.0
+
